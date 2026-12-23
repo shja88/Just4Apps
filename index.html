@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Just4Apps: free, open source Android apps</title>
+		<meta name="description" content="Free, open source Android apps with no ads and no tracking: Digital Picture Frame, Mass Delete and Repo Tickets.">
+		<link rel="icon" href="images/logo-small.svg" type="image/svg+xml">
+		<link rel="alternate icon" href="favicon.ico">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<a class="skip" href="#main">Skip to content</a>
+
+		<!-- Pictures used by the photo demos -->
+		<svg class="sprite" aria-hidden="true">
+			<symbol id="mountains" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#8ed1f2" d="M0 0h120v80H0z"/><circle cx="88" cy="22" r="10" fill="#ffc93c"/><path fill="#6bb58a" d="M0 56 32 20l48 60H0z"/><path fill="#2f7f5f" d="M24 80 74 34l46 36v10z"/></symbol>
+			<symbol id="sea" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#ffb38a" d="M0 0h120v80H0z"/><circle cx="42" cy="46" r="17" fill="#fff0b8"/><path fill="#2b6cb8" d="M0 46h120v34H0z"/><path fill="#4d96ff" d="M0 62h120v18H0z"/><path fill="#fff" d="M78 14v36H56zM82 22v28h15z"/><path fill="#13233c" d="M52 53h50l-8 11H61z"/></symbol>
+			<symbol id="city" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#1e2f5c" d="M0 0h120v80H0z"/><circle cx="26" cy="20" r="9" fill="#fff0b8"/><path fill="#3a4f8f" d="M0 40h20v40H0zM44 30h20v50H44zM88 36h32v44H88z"/><path fill="#0f1b38" d="M16 26h26v54H16zM62 16h26v64H62zM100 50h20v30h-20z"/><path fill="#ffd93d" d="M21 33h5v6h-5zM31 33h5v6h-5zM31 46h5v6h-5zM21 59h5v6h-5zM67 24h5v6h-5zM78 24h5v6h-5zM67 38h5v6h-5zM78 52h5v6h-5zM67 64h5v6h-5z"/></symbol>
+			<symbol id="balloon" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#bfe6ff" d="M0 0h120v80H0z"/><path fill="#fff" d="M4 26h30v7H4zM88 46h28v7H88z"/><path fill="#ef5350" d="M60 6c-14 0-23 9-23 21 0 13 13 20 17 29h12c4-9 17-16 17-29C83 15 74 6 60 6z"/><path fill="#ffd93d" d="M60 6c-6 0-10 9-10 21 0 13 4 20 6 29h8c2-9 6-16 6-29C70 15 66 6 60 6z"/><path fill="#7a4a2b" d="M54 62h12v10H54z"/></symbol>
+			<symbol id="desert" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#ffe3a3" d="M0 0h120v80H0z"/><circle cx="92" cy="24" r="12" fill="#ff8f5a"/><path fill="#e8a65c" d="M0 58q32-16 62-4t58-4v30H0z"/><path fill="#2f7f5f" d="M46 18h12v50H46zM30 30h8v12h8v8H30zM66 24h8v20H58v-8h8z"/></symbol>
+			<symbol id="cabin" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><path fill="#a9c7e8" d="M0 0h120v80H0z"/><path fill="#fff" d="M0 56h120v24H0z"/><path fill="#2f7f5f" d="M22 14 40 62H4zM102 24l14 38H88z"/><path fill="#8a5232" d="M46 38h36v28H46z"/><path fill="#13233c" d="M40 40 64 20l24 20z"/><path fill="#ffd93d" d="M52 46h9v9h-9z"/><path fill="#4d2c1a" d="M67 46h9v20h-9z"/></symbol>
+		</svg>
+
+		<header class="top wrap">
+			<a href="#main"><img src="images/logo-small.svg" alt="Just4Apps, home" width="64" height="64"></a>
+			<nav aria-label="Main">
+				<ul>
+					<li><a href="#apps">Apps</a></li>
+					<li><a href="#work">Work</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li><a href="privacy.html">Privacy</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main id="main">
+			<div class="wrap hero">
+				<!-- Lettering drawn in the shapes of the logo -->
+				<h1 aria-label="Just for Apps">
+					<span class="block blue"><svg viewBox="0 0 350 100" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0)" d="M54 0H80V100H0V62H26V74H54Z"/><path transform="translate(90)" d="M0 0H26V74H54V0H80V100H0Z"/><path transform="translate(180)" d="M0 0H80V24H26V38H80V100H0V76H54V62H0Z"/><path transform="translate(270)" d="M0 0H80V26H53V100H27V26H0Z"/></svg></span>
+					<span class="block green for"><svg viewBox="0 0 260 100" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0)" d="M0 0H80V24H26V40H66V63H26V100H0Z"/><path transform="translate(90)" d="M0 0H80V100H0ZM26 24V76H54V24Z"/><path transform="translate(180)" d="M0 0H80V48H64V62H80V100H54V68H26V100H0ZM26 24V44H54V24Z"/></svg></span>
+					<span class="block yellow"><svg viewBox="0 0 350 100" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0)" d="M0 0H80V100H54V70H26V100H0ZM26 24V46H54V24Z"/><path transform="translate(90)" d="M0 0H80V68H26V100H0ZM26 24V44H54V24Z"/><path transform="translate(180)" d="M0 0H80V68H26V100H0ZM26 24V44H54V24Z"/><path transform="translate(270)" d="M0 0H80V24H26V38H80V100H0V76H54V62H0Z"/></svg></span>
+				</h1>
+				<div class="intro">
+					<p>Free, open source Android apps with no ads and no tracking.</p>
+					<a class="button" href="#apps">See the apps</a>
+				</div>
+			</div>
+
+			<section id="apps" class="wrap">
+				<h2>Our apps</h2>
+				<p class="lead">Each one does a single job. Try them here.</p>
+
+				<article class="app">
+					<div class="demo block blue">
+						<div class="frame" role="img" aria-label="A picture frame showing a slideshow of drawings">
+							<svg class="on"><use href="#mountains"/></svg>
+							<svg><use href="#sea"/></svg>
+							<svg><use href="#city"/></svg>
+							<svg><use href="#balloon"/></svg>
+							<svg><use href="#desert"/></svg>
+							<svg><use href="#cabin"/></svg>
+						</div>
+						<div class="controls" id="frame-controls" hidden>
+							<span id="speed-label">Seconds per photo</span>
+							<div class="speeds" role="group" aria-labelledby="speed-label">
+								<button type="button" data-seconds="1" aria-pressed="false">1</button>
+								<button type="button" data-seconds="3" aria-pressed="true">3</button>
+								<button type="button" data-seconds="10" aria-pressed="false">10</button>
+							</div>
+							<button class="pause" type="button">Pause</button>
+						</div>
+					</div>
+					<div class="app-text">
+						<img class="app-icon" src="images/digital-picture-frame.svg" alt="" width="68" height="68">
+						<h3>Digital Picture Frame</h3>
+						<p>Turn an Android tablet into a digital picture frame that plays a slideshow of the photos and videos you choose.</p>
+						<ul>
+							<li>Set how long each photo stays on screen</li>
+							<li>Play videos to the end, with or without sound</li>
+							<li>Swipe to move between photos and videos yourself</li>
+							<li>Keeps the screen on while it plays</li>
+						</ul>
+						<a class="button" href="https://github.com/shja88/DigitalPictureFrame">View on GitHub</a>
+					</div>
+				</article>
+
+				<article class="app flip">
+					<div class="demo block yellow">
+						<div class="tiles" role="group" aria-label="Photos to tick">
+							<button class="tile" type="button" aria-pressed="false" aria-label="Mountains" disabled><svg aria-hidden="true"><use href="#mountains"/></svg></button>
+							<button class="tile" type="button" aria-pressed="false" aria-label="Sailing boat" disabled><svg aria-hidden="true"><use href="#sea"/></svg></button>
+							<button class="tile" type="button" aria-pressed="false" aria-label="City at night" disabled><svg aria-hidden="true"><use href="#city"/></svg></button>
+							<button class="tile" type="button" aria-pressed="false" aria-label="Hot air balloon" disabled><svg aria-hidden="true"><use href="#balloon"/></svg></button>
+							<button class="tile" type="button" aria-pressed="false" aria-label="Cactus" disabled><svg aria-hidden="true"><use href="#desert"/></svg></button>
+							<button class="tile" type="button" aria-pressed="false" aria-label="Cabin in the snow" disabled><svg aria-hidden="true"><use href="#cabin"/></svg></button>
+						</div>
+						<div class="controls" id="delete-controls" hidden>
+							<span id="delete-status" role="status"></span>
+							<button class="button" id="delete-button" type="button">Delete</button>
+						</div>
+					</div>
+					<div class="app-text">
+						<img class="app-icon" src="images/mass-delete.svg" alt="" width="68" height="68">
+						<h3>Mass Delete</h3>
+						<p>Clean up your Android device by going through your photos and videos one by one and deleting the ones you don’t need.</p>
+						<ul>
+							<li>Start with the newest, oldest, largest or smallest</li>
+							<li>Review everything you ticked before it’s deleted</li>
+							<li>Move files to the trash on Android 11 and later</li>
+						</ul>
+						<a class="button" href="https://github.com/shja88/MassDelete">View on GitHub</a>
+					</div>
+				</article>
+
+				<article class="app">
+					<div class="demo block green">
+						<div class="board" role="group" aria-label="Ticket board">
+							<div class="lane" role="group" aria-label="To do">
+								<b aria-hidden="true">To do</b>
+								<button class="ticket story" type="button" disabled><small>APP-3</small> Add dark mode</button>
+								<button class="ticket bug" type="button" disabled><small>APP-4</small> Fix sign-in</button>
+							</div>
+							<div class="lane" role="group" aria-label="In progress">
+								<b aria-hidden="true">In progress</b>
+								<button class="ticket task" type="button" disabled><small>APP-2</small> Draw the icon</button>
+							</div>
+							<div class="lane" role="group" aria-label="Done">
+								<b aria-hidden="true">Done</b>
+								<button class="ticket task" type="button" disabled><small>APP-1</small> Pick a name</button>
+							</div>
+						</div>
+						<div class="controls" id="board-controls" hidden>
+							<span id="board-status" role="status">Press a ticket to move it along.</span>
+						</div>
+					</div>
+					<div class="app-text">
+						<img class="app-icon" src="images/repo-tickets.svg" alt="" width="68" height="68">
+						<h3>Repo Tickets</h3>
+						<p>Track your team’s work on an Android device, with a GitHub repository as the only backend. You need a GitHub account and a personal access token.</p>
+						<ul>
+							<li>Plan with a board, sprints and a backlog</li>
+							<li>Organize epics, stories, tasks, bugs and subtasks</li>
+							<li>Comment on tickets and see who changed what</li>
+							<li>Get notified when others make changes</li>
+						</ul>
+						<a class="button" href="https://github.com/shja88/RepoTickets">View on GitHub</a>
+					</div>
+				</article>
+			</section>
+
+			<section id="privacy" class="wrap">
+				<h2>What our apps ask for</h2>
+				<p class="lead">Digital Picture Frame and Mass Delete have no permission to use the internet, so your photos and videos have no way out through them. Repo Tickets uses it only to connect to GitHub.</p>
+				<div class="table">
+					<table>
+						<thead>
+							<tr><th scope="col">Access</th><th scope="col">Digital Picture Frame</th><th scope="col">Mass Delete</th><th scope="col">Repo Tickets</th></tr>
+						</thead>
+						<tbody>
+							<tr><th scope="row">Photos</th><td data-app="Digital Picture Frame"><b>Yes</b> <span>to show the ones you choose</span></td><td data-app="Mass Delete"><b>Yes</b> <span>to view and delete them</span></td><td data-app="Repo Tickets"><b>No</b></td></tr>
+							<tr><th scope="row">Videos</th><td data-app="Digital Picture Frame"><b>Yes</b> <span>to show the ones you choose</span></td><td data-app="Mass Delete"><b>Yes</b> <span>to view and delete them</span></td><td data-app="Repo Tickets"><b>No</b></td></tr>
+							<tr><th scope="row">Internet</th><td data-app="Digital Picture Frame"><b>No</b></td><td data-app="Mass Delete"><b>No</b></td><td data-app="Repo Tickets"><b>Yes</b> <span>to connect to GitHub</span></td></tr>
+							<tr><th scope="row">Notifications</th><td data-app="Digital Picture Frame"><b>No</b></td><td data-app="Mass Delete"><b>No</b></td><td data-app="Repo Tickets"><b>Yes</b> <span>to tell you about changes, if you allow it</span></td></tr>
+							<tr><th scope="row">GitHub account</th><td data-app="Digital Picture Frame"><b>No</b></td><td data-app="Mass Delete"><b>No</b></td><td data-app="Repo Tickets"><b>Yes</b> <span>to read and save your tickets</span></td></tr>
+							<tr><th scope="row">Ads or analytics</th><td data-app="Digital Picture Frame"><b>None</b></td><td data-app="Mass Delete"><b>None</b></td><td data-app="Repo Tickets"><b>None</b></td></tr>
+						</tbody>
+					</table>
+				</div>
+				<p class="after"><a href="privacy.html">Read the full privacy policy</a></p>
+			</section>
+
+			<section id="work" class="wrap work">
+				<div>
+					<h2>What we work with</h2>
+					<p class="lead">We build simple, dependable software, with clean code and respect for your privacy.</p>
+					<ul class="skills">
+						<li><h3>Android apps</h3><span>Kotlin</span></li>
+						<li><h3>Web interfaces</h3><span>HTML5, CSS3 and JavaScript</span></li>
+						<li><h3>Backend</h3><span>Java and Python</span></li>
+					</ul>
+				</div>
+				<img src="images/logo.svg" alt="Just4Apps logo: the letters J, 4 and A locked together in a circle" width="380" height="380" loading="lazy">
+			</section>
+
+			<section id="contact" class="wrap">
+				<div class="contact block green">
+					<h2>Get in touch</h2>
+					<a class="email" href="mailto:official.just4apps.com@gmail.com">official.just4apps.com@<wbr>gmail.com</a>
+					<ul>
+						<li><a href="https://github.com/shja88">GitHub</a></li>
+						<li><a href="https://www.linkedin.com/in/shalom-jamil/">LinkedIn</a></li>
+					</ul>
+				</div>
+			</section>
+		</main>
+
+		<footer class="foot wrap">
+			<span>Website &copy; Shalom Jamil. Our apps are licensed under GPL-3.0-or-later. Android is a trademark of Google LLC. GitHub is a trademark of GitHub, Inc., which is not affiliated with Repo Tickets.</span>
+			<a href="privacy.html">Privacy policy</a>
+		</footer>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
